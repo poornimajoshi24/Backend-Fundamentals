@@ -8,7 +8,7 @@ const connectTODb=require("./src/config/database");
 // function connectTODb() {
 //   mongoose
 //     .connect(
-//       "mongodb+srv://joshipoornima969_db_user:Poornima123@cluster0.rhw72pt.mongodb.net/abc",
+//       process.env.MONGO_URI, // real URI lives only in .env, never in code
 //     )
 //     .then(() => {//ki jab bhi hum mongoose.connect ki help se(hmaari local machine pe running server jab mumbai vaale cluster ) apne database se connect kar jayenge tab ye vala chal jayega jisse humein pata chal jayega ki humara server database se connect ho gaya hai
 //       console.log("connected to database");
